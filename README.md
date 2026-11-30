@@ -71,6 +71,35 @@ I contribute to public projects across the Nyxara India GitHub organization, inc
 
 **Current learning areas:** Machine learning · Foundation models · Mobile engineering · Cybersecurity · Cloud infrastructure
 
+## English Fluency Journey
+
+<div align="center">
+
+[![Fluency Goal](https://img.shields.io/badge/Fluency_Goal-100%25-2ea44f?style=for-the-badge&logo=readme&logoColor=white)](https://github.com/amalkaji-mca/English-Fluency)
+[![Daily Practice](https://img.shields.io/badge/Daily_Practice-60_min-4f46e5?style=for-the-badge&logo=clockify&logoColor=white)](https://github.com/amalkaji-mca/English-Fluency)
+
+**A long-term commitment to clear, natural, confident communication—not a claim of current mastery.**
+
+</div>
+
+I’m following a structured English-learning programme, practising one skill at a time and tracking progress transparently.
+
+| Current snapshot | Progress |
+|---|---:|
+| Programme days recorded | 1 of 1,862 |
+| Overall programme completion | 0.054% |
+| Daily practice target | 60 minutes |
+| Current stage | Beginner foundations |
+
+**Skills in the programme:**
+
+- **Started:** Basic grammar, sentence formation, simple self-introduction, capitalization, and punctuation
+- **Building next:** Vocabulary, listening, pronunciation, spoken fluency, and writing
+- **Long-term goal:** Confident everyday and professional communication, including public speaking
+
+[![English Fluency Journey](https://img.shields.io/badge/Explore-English_Fluency_Journey-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amalkaji-mca/English-Fluency)
+[View the progress tracker](https://github.com/amalkaji-mca/English-Fluency/blob/main/progress.md) · [See the learning plan](https://github.com/amalkaji-mca/English-Fluency/blob/main/README.md)
+
 ## GitHub Activity
 
 <div align="center">
