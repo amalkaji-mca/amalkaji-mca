@@ -18,7 +18,7 @@ I build useful digital products across **AI, mobile, and security**—and lead N
 
 I’m an Integrated MCA student at **Amal Jyothi College of Engineering** (2026–2031), a software developer, and the **Founder & CEO of Nyxara India**, a role I began in **August 2026**.
 
-My work spans product development, generative AI, mobile applications, and cybersecurity. I enjoy learning through building: understanding a problem, shaping a practical solution, and improving it through iteration.
+My work spans product development, generative AI, mobile applications, and cybersecurity. I enjoy learning through building: understanding a problem, shaping a practical solution, and improving it[...]
 
 - **Building with:** Flutter, Dart, Python, JavaScript, Firebase, HTML, and CSS
 - **Exploring:** Machine learning, foundation models, cloud infrastructure, and cyber defense
@@ -31,11 +31,11 @@ My work spans product development, generative AI, mobile applications, and cyber
 ### Founder & CEO · [Nyxara India](https://github.com/nyxaraindia)
 **August 2026–Present**
 
-Leading Nyxara India while contributing to the development of its software and AI projects. My approach is hands-on: pair clear product thinking with practical engineering, keep learning, and deliver work that creates value for people.
+Leading Nyxara India while contributing to the development of its software and AI projects. My approach is hands-on: pair clear product thinking with practical engineering, keep learning, and deli[...]
 
 ## Selected Work
 
-### [Personal Portfolio](https://amalkaji-mca.github.io/Portfolio/)
+### [Personal Portfolio](https://amalkaji-mca.github.io/Portfolio/) 
 A home for my background, skills, projects, and development journey.
 
 **Built with:** HTML · CSS · JavaScript  
@@ -86,8 +86,8 @@ I’m following a structured English-learning programme, practising one skill at
 
 | Current snapshot | Progress |
 |---|---:|
-| Programme days recorded | 1 of 1,862 |
-| Overall programme completion | 0.054% |
+| Programme days recorded | 6 of 1,862 |
+| Overall programme completion | 0.322% |
 | Daily practice target | 60 minutes |
 | Current stage | Beginner foundations |
 
@@ -106,7 +106,7 @@ I’m following a structured English-learning programme, practising one skill at
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=amalkaji-mca&theme=github-dark&hide_border=true)](https://git.io/streak-stats)
 
-[![Amal's GitHub stats](https://github-readme-stats.vercel.app/api?username=amalkaji-mca&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true)](https://github.com/amalkaji-mca)
+[![Amal's GitHub stats](https://github-readme-stats.vercel.app/api?username=amalkaji-mca&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
 
 </div>
 
