@@ -18,7 +18,7 @@ I build useful digital products across **AI, mobile, and security**—and lead N
 
 I’m an Integrated MCA student at **Amal Jyothi College of Engineering** (2026–2031), a software developer, and the **Founder & CEO of Nyxara India**, a role I began in **August 2026**.
 
-My work spans product development, generative AI, mobile applications, and cybersecurity. I enjoy learning through building: understanding a problem, shaping a practical solution, and improving it[...]
+My work spans product development, generative AI, mobile applications, and cybersecurity. I enjoy learning through building: understanding a problem, shaping a practical solution, and improving it through hands-on work.
 
 - **Building with:** Flutter, Dart, Python, JavaScript, Firebase, HTML, and CSS
 - **Exploring:** Machine learning, foundation models, cloud infrastructure, and cyber defense
@@ -31,11 +31,11 @@ My work spans product development, generative AI, mobile applications, and cyber
 ### Founder & CEO · [Nyxara India](https://github.com/nyxaraindia)
 **August 2026–Present**
 
-Leading Nyxara India while contributing to the development of its software and AI projects. My approach is hands-on: pair clear product thinking with practical engineering, keep learning, and deli[...]
+Leading Nyxara India while contributing to the development of its software and AI projects. My approach is hands-on: pair clear product thinking with practical engineering, keep learning, and deliver useful work.
 
 ## Selected Work
 
-### [Personal Portfolio](https://amalkaji-mca.github.io/Portfolio/) 
+### [Personal Portfolio](https://amalkaji-mca.github.io/Portfolio/)
 A home for my background, skills, projects, and development journey.
 
 **Built with:** HTML · CSS · JavaScript  
@@ -99,6 +99,18 @@ I’m following a structured English-learning programme, practising one skill at
 
 [![English Fluency Journey](https://img.shields.io/badge/Explore-English_Fluency_Journey-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amalkaji-mca/English-Fluency)
 [View the progress tracker](https://github.com/amalkaji-mca/English-Fluency/blob/main/progress.md) · [See the learning plan](https://github.com/amalkaji-mca/English-Fluency/blob/main/README.md)
+
+## Learning Journeys & Progress
+
+A snapshot of my long-term technology, problem-solving, and creative learning tracks. Progress below reflects documented repository activity, not a claim of mastery.
+
+| Journey | Progress snapshot | Programme completion | Repository |
+|---|---|---:|---|
+| **Tech Mastery (2026–2030)** | 12 daily learning logs recorded | 12 / 1,461 days (**0.82%**) | [Open Tech Mastery](https://github.com/amalkaji-mca/Tech-Mastery-2026-2030) · [Daily learning log](https://github.com/amalkaji-mca/Tech-Mastery-2026-2030/tree/main/10-DAILY-LEARNING-LOG) |
+| **LeetCode problem solving (2026–2030)** | Days 1–2 documented as completed; Day 3 work is present | Problem-solving journey in progress; no overall completion percentage set | [Open LeetCode journey](https://github.com/amalkaji-mca/TechMastery-LeetCode) · [Day 1](https://github.com/amalkaji-mca/TechMastery-LeetCode/tree/main/DAY_01) · [Day 2](https://github.com/amalkaji-mca/TechMastery-LeetCode/tree/main/DAY_02) · [Day 3 work](https://github.com/amalkaji-mca/TechMastery-LeetCode/tree/main/DAY_03) |
+| **Creative Mastery (2026–2030)** | Programme roadmap and progress tracker are set up; no completed daily logs recorded yet | Progress not yet quantified | [Open Creative Mastery](https://github.com/amalkaji-mca/creative-mastery-2030) · [Progress tracker](https://github.com/amalkaji-mca/creative-mastery-2030/tree/main/13-PROGRESS-TRACKER) |
+
+*Progress snapshot: 9 December 2026. Completion is only quantified where a documented denominator is available; repository activity and trackers may change over time.*
 
 ## GitHub Activity
 
