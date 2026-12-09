@@ -86,15 +86,17 @@ I’m following a structured English-learning programme, practising one skill at
 
 | Current snapshot | Progress |
 |---|---:|
-| Programme days recorded | 6 of 1,862 |
-| Overall programme completion | 0.322% |
+| Programme days recorded | 10 of 1,862 |
+| Overall programme completion | 0.537% |
 | Daily practice target | 60 minutes |
+| Practice streak | 10 days |
 | Current stage | Beginner foundations |
 
 **Skills in the programme:**
 
 - **Started:** Basic grammar, sentence formation, simple self-introduction, capitalization, and punctuation
-- **Building next:** Vocabulary, listening, pronunciation, spoken fluency, and writing
+- **Practising:** Vocabulary, listening, pronunciation, spoken fluency, writing, and public-speaking skills
+- **Day 10 focus:** Daily-life speaking, future ambitions, professional communication, cumulative revision, and the importance of English
 - **Long-term goal:** Confident everyday and professional communication, including public speaking
 
 [![English Fluency Journey](https://img.shields.io/badge/Explore-English_Fluency_Journey-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amalkaji-mca/English-Fluency)
@@ -106,7 +108,7 @@ A snapshot of my long-term technology, problem-solving, and creative learning tr
 
 | Journey | Progress snapshot | Programme completion | Repository |
 |---|---|---:|---|
-| **Tech Mastery (2026–2030)** | 12 daily learning logs recorded | 12 / 1,461 days (**0.82%**) | [Open Tech Mastery](https://github.com/amalkaji-mca/Tech-Mastery-2026-2030) · [Daily learning log](https://github.com/amalkaji-mca/Tech-Mastery-2026-2030/tree/main/10-DAILY-LEARNING-LOG) |
+| **Tech Mastery (2026–2030)** | 12 daily learning logs recorded | 12 / 1,461 days (**0.82%**) | [Open Tech Mastery](https://github.com/amalkaji-mca/Tech-Mastery-2026-2030) · [Daily learning logs](https://github.com/amalkaji-mca/Tech-Mastery-2026-2030/tree/main/10-DAILY-LEARNING-LOG) |
 | **LeetCode problem solving (2026–2030)** | Days 1–2 documented as completed; Day 3 work is present | Problem-solving journey in progress; no overall completion percentage set | [Open LeetCode journey](https://github.com/amalkaji-mca/TechMastery-LeetCode) · [Day 1](https://github.com/amalkaji-mca/TechMastery-LeetCode/tree/main/DAY_01) · [Day 2](https://github.com/amalkaji-mca/TechMastery-LeetCode/tree/main/DAY_02) · [Day 3 work](https://github.com/amalkaji-mca/TechMastery-LeetCode/tree/main/DAY_03) |
 | **Creative Mastery (2026–2030)** | Programme roadmap and progress tracker are set up; no completed daily logs recorded yet | Progress not yet quantified | [Open Creative Mastery](https://github.com/amalkaji-mca/creative-mastery-2030) · [Progress tracker](https://github.com/amalkaji-mca/creative-mastery-2030/tree/main/13-PROGRESS-TRACKER) |
 
