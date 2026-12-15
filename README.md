@@ -1,133 +1,139 @@
 <div align="center">
+  <img src="./profile-3d-showcase.svg" width="100%" alt="Amal K. Aji - Founder, Software Developer, AI and Cybersecurity Builder"/>
+</div>
 
-# Amal K. Aji
+<div align="center">
 
-**Founder & CEO, Nyxara India · Software Developer · AI & Cybersecurity Builder**
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-8B7CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://amalkaji-mca.github.io/Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amal-k-aji-nyxara-in/)
+[![Email](https://img.shields.io/badge/EMAIL-EC6CFF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amalkunnumpurth@gmail.com)
+[![Nyxara India](https://img.shields.io/badge/NYXARA_INDIA-66E3FF?style=for-the-badge&logo=github&logoColor=111827)](https://github.com/nyxaraindia)
 
-I build useful digital products across **AI, mobile, and security**—and lead Nyxara India with a focus on turning ambitious ideas into thoughtful, working software.
+</div>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-4f46e5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://amalkaji-mca.github.io/Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amal-k-aji-nyxara-in/)
-[![Email](https://img.shields.io/badge/Email-Get_in_touch-EA43F5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amalkunnumpurth@gmail.com)
-
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1400&color=66E3FF&center=true&vCenter=true&width=780&lines=Founder+%26+CEO+at+Nyxara+India;Building+AI-Driven+Digital+Products;Exploring+Cybersecurity+%26+Cloud;Integrated+MCA+%2B+2026-2031+Journey" alt="Animated developer roles"/>
 </div>
 
 ---
 
-## About
+## Mission
 
-I’m an Integrated MCA student at **Amal Jyothi College of Engineering** (2026–2031), a software developer, and the **Founder & CEO of Nyxara India**, a role I began in **August 2026**.
+I’m an **Integrated MCA student** at Amal Jyothi College of Engineering (2026–2031), a software developer, and **Founder & CEO of Nyxara India**. I build across generative AI, mobile engineering, software products, and cybersecurity—turning ambitious ideas into useful, working systems.
 
-My work spans product development, generative AI, mobile applications, and cybersecurity. I enjoy learning through building: understanding a problem, shaping a practical solution, and improving it through hands-on work.
+```text
+FOCUS  →  AI  +  MOBILE  +  SECURITY
+METHOD →  UNDERSTAND  →  BUILD  →  IMPROVE
+ETHOS  →  THINK CLEARLY  ·  SHIP THOUGHTFULLY
+```
 
-- **Building with:** Flutter, Dart, Python, JavaScript, Firebase, HTML, and CSS
-- **Exploring:** Machine learning, foundation models, cloud infrastructure, and cyber defense
-- **Interested in:** Product engineering, responsible AI, mobile experiences, and security-minded design
-- **Open to:** Meaningful collaborations in software, AI, mobile, and cybersecurity
-- **Languages:** English (Fluent)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Leadership</h3>
+      <p><strong>Founder & CEO · <a href="https://github.com/nyxaraindia">Nyxara India</a></strong><br/>August 2026–Present</p>
+      <p>Hands-on product thinking, practical engineering, team momentum, and continuous learning.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Education</h3>
+      <p><strong>Integrated MCA</strong><br/>Amal Jyothi College of Engineering<br/>2026–2031</p>
+      <p>Building a strong foundation across software, data, AI, security, and engineering.</p>
+    </td>
+  </tr>
+</table>
 
-## Leadership
+---
 
-### Founder & CEO · [Nyxara India](https://github.com/nyxaraindia)
-**August 2026–Present**
+## Technology Universe
 
-Leading Nyxara India while contributing to the development of its software and AI projects. My approach is hands-on: pair clear product thinking with practical engineering, keep learning, and deliver useful work.
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,dart,flutter,js,html,css,firebase,sqlite,git,github,vscode&perline=6" alt="Programming and development technologies"/>
+</div>
+
+<table>
+  <tr><th>Now Building</th><th>Now Exploring</th><th>Long-Term Interests</th></tr>
+  <tr>
+    <td>Flutter · Dart · Python<br/>JavaScript · Firebase · SQLite</td>
+    <td>Machine learning · Foundation models<br/>Cloud infrastructure · Cyber defense</td>
+    <td>Responsible AI · Product engineering<br/>Mobile experiences · Security design</td>
+  </tr>
+</table>
+
+---
 
 ## Selected Work
 
-### [Personal Portfolio](https://amalkaji-mca.github.io/Portfolio/)
-A home for my background, skills, projects, and development journey.
-
-**Built with:** HTML · CSS · JavaScript  
-**Source:** [amalkaji-mca/Portfolio](https://github.com/amalkaji-mca/Portfolio) · **Live site:** [Open portfolio](https://amalkaji-mca.github.io/Portfolio/)
-
-### Nyxara India Projects
-I contribute to public projects across the Nyxara India GitHub organization, including:
-
-- [TWELVEND](https://github.com/nyxaraindia/TWELVEND)
-- [Nyxara-Ai](https://github.com/nyxaraindia/Nyxara-Ai)
-- [AVYRON](https://github.com/nyxaraindia/AVYRON)
-- [ESVRO](https://github.com/nyxaraindia/ESVRO)
-- [LUNA-NAV](https://github.com/nyxaraindia/LUNA-NAV)
-- [VAYORA](https://github.com/nyxaraindia/VAYORA)
-- [CurVitae](https://github.com/nyxaraindia/CurVitae)
-- [InstaXara](https://github.com/nyxaraindia/InstaXara)
-- [CELESTIFY](https://github.com/nyxaraindia/CELESTIFY)
-- [SKEIN](https://github.com/nyxaraindia/SKEIN)
-- [NYXARA-INDIA](https://github.com/nyxaraindia/NYXARA-INDIA)
-
-## Technologies & Interests
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Generative_AI-6D28D9?style=flat-square&logo=googlegemini&logoColor=white" alt="Generative AI" />
-  <img src="https://img.shields.io/badge/Cybersecurity-1E40AF?style=flat-square&logo=shieldsdotio&logoColor=white" alt="Cybersecurity" />
-</p>
-
-**Current learning areas:** Machine learning · Foundation models · Mobile engineering · Cybersecurity · Cloud infrastructure
-
-## English Fluency Journey
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://amalkaji-mca.github.io/Portfolio/">Personal Portfolio</a></h3>
+      <p>Background, skills, projects, and development journey.</p>
+      <p><strong>Stack:</strong> HTML · CSS · JavaScript</p>
+      <p><a href="https://github.com/amalkaji-mca/Portfolio">Source</a> · <a href="https://amalkaji-mca.github.io/Portfolio/">Live</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/nyxaraindia">Nyxara India</a></h3>
+      <p>Public product and AI initiatives across the Nyxara ecosystem.</p>
+      <p><a href="https://github.com/nyxaraindia/TWELVEND">TWELVEND</a> · <a href="https://github.com/nyxaraindia/Nyxara-Ai">Nyxara-Ai</a> · <a href="https://github.com/nyxaraindia/AVYRON">AVYRON</a></p>
+      <p><a href="https://github.com/nyxaraindia/ESVRO">ESVRO</a> · <a href="https://github.com/nyxaraindia/LUNA-NAV">LUNA-NAV</a> · <a href="https://github.com/nyxaraindia/VAYORA">VAYORA</a></p>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
 
-[![Fluency Goal](https://img.shields.io/badge/Fluency_Goal-100%25-2ea44f?style=for-the-badge&logo=readme&logoColor=white)](https://github.com/amalkaji-mca/English-Fluency)
-[![Daily Practice](https://img.shields.io/badge/Daily_Practice-60_min-4f46e5?style=for-the-badge&logo=clockify&logoColor=white)](https://github.com/amalkaji-mca/English-Fluency)
-
-**A long-term commitment to clear, natural, confident communication—not a claim of current mastery.**
+[![Nyxara](https://img.shields.io/badge/Explore_All-CurVitae_·_InstaXara_·_CELESTIFY_·_SKEIN-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/orgs/nyxaraindia/repositories)
 
 </div>
 
-I’m following a structured English-learning programme, practising one skill at a time and tracking progress transparently.
-
-| Current snapshot | Progress |
-|---|---:|
-| Programme days recorded | 10 of 1,862 |
-| Overall programme completion | 0.537% |
-| Daily practice target | 60 minutes |
-| Practice streak | 10 days |
-| Current stage | Beginner foundations |
-
-**Skills in the programme:**
-
-- **Started:** Basic grammar, sentence formation, simple self-introduction, capitalization, and punctuation
-- **Practising:** Vocabulary, listening, pronunciation, spoken fluency, writing, and public-speaking skills
-- **Day 10 focus:** Daily-life speaking, future ambitions, professional communication, cumulative revision, and the importance of English
-- **Long-term goal:** Confident everyday and professional communication, including public speaking
-
-[![English Fluency Journey](https://img.shields.io/badge/Explore-English_Fluency_Journey-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amalkaji-mca/English-Fluency)
-[View the progress tracker](https://github.com/amalkaji-mca/English-Fluency/blob/main/progress.md) · [See the learning plan](https://github.com/amalkaji-mca/English-Fluency/blob/main/README.md)
-
-## Learning Journeys & Progress
-
-A snapshot of my long-term technology, problem-solving, and creative learning tracks. Progress below reflects documented repository activity, not a claim of mastery.
-
-| Journey | Progress snapshot | Programme completion | Repository |
-|---|---|---:|---|
-| **Tech Mastery (2026–2030)** | 12 daily learning logs recorded | 12 / 1,461 days (**0.82%**) | [Open Tech Mastery](https://github.com/amalkaji-mca/Tech-Mastery-2026-2030) · [Daily learning logs](https://github.com/amalkaji-mca/Tech-Mastery-2026-2030/tree/main/10-DAILY-LEARNING-LOG) |
-| **LeetCode problem solving (2026–2030)** | Days 1–2 documented as completed; Day 3 work is present | Problem-solving journey in progress; no overall completion percentage set | [Open LeetCode journey](https://github.com/amalkaji-mca/TechMastery-LeetCode) · [Day 1](https://github.com/amalkaji-mca/TechMastery-LeetCode/tree/main/DAY_01) · [Day 2](https://github.com/amalkaji-mca/TechMastery-LeetCode/tree/main/DAY_02) · [Day 3 work](https://github.com/amalkaji-mca/TechMastery-LeetCode/tree/main/DAY_03) |
-| **Creative Mastery (2026–2030)** | Programme roadmap and progress tracker are set up; no completed daily logs recorded yet | Progress not yet quantified | [Open Creative Mastery](https://github.com/amalkaji-mca/creative-mastery-2030) · [Progress tracker](https://github.com/amalkaji-mca/creative-mastery-2030/tree/main/13-PROGRESS-TRACKER) |
-
-*Progress snapshot: 9 December 2026. Completion is only quantified where a documented denominator is available; repository activity and trackers may change over time.*
+---
 
 ## GitHub Activity
 
 <div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=amalkaji-mca&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=14" alt="GitHub statistics"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amalkaji-mca&layout=compact&theme=tokyonight&hide_border=true&border_radius=14" alt="Top languages"/>
+</div>
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=amalkaji-mca&theme=github-dark&hide_border=true)](https://git.io/streak-stats)
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=amalkaji-mca&theme=tokyonight&hide_border=true&border_radius=14" alt="GitHub contribution streak"/>
+</div>
 
-[![Amal's GitHub stats](https://github-readme-stats.vercel.app/api?username=amalkaji-mca&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=amalkaji-mca&theme=react-dark&hide_border=true&area=true"/>
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=amalkaji-mca&theme=github-light&hide_border=true&area=true" alt="Amal's activity graph"/>
+  </picture>
+</div>
+
+---
+
+## Learning Journeys
+
+| Journey | Documented Progress | Completion |
+|---|---|---:|
+| **[English Fluency](https://github.com/amalkaji-mca/English-Fluency)** | 10 of 1,862 programme days · 60-minute daily target | 0.537% |
+| **[Tech Mastery](https://github.com/amalkaji-mca/Tech-Mastery-2026-2030)** | 12 of 1,461 daily learning logs | 0.82% |
+| **[LeetCode Mastery](https://github.com/amalkaji-mca/TechMastery-LeetCode)** | Days 1–2 completed · Day 3 work present | In progress |
+| **[Creative Mastery](https://github.com/amalkaji-mca/creative-mastery-2030)** | Roadmap and tracker established | Not yet quantified |
+
+<div align="center">
+
+[![English](https://img.shields.io/badge/ENGLISH_FLUENCY-STARTED-2ea44f?style=flat-square&logo=readme&logoColor=white)](https://github.com/amalkaji-mca/English-Fluency)
+[![Tech](https://img.shields.io/badge/TECH_MASTERY-IN_PROGRESS-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/amalkaji-mca/Tech-Mastery-2026-2030)
+[![LeetCode](https://img.shields.io/badge/LEETCODE-PRACTISING-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://github.com/amalkaji-mca/TechMastery-LeetCode)
+[![Creative](https://img.shields.io/badge/CREATIVE_MASTERY-ROADMAP-EC6CFF?style=flat-square&logo=adobecreativecloud&logoColor=white)](https://github.com/amalkaji-mca/creative-mastery-2030)
 
 </div>
+
+*Progress snapshot: 15 December 2026. Documented activity, not a claim of mastery.*
 
 ---
 
 <div align="center">
 
-*Think clearly. Build thoughtfully. Keep moving forward.*
+### Let’s build something meaningful.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:66E3FF,50:8B7CF6,100:EC6CFF&section=footer&text=THINK%20CLEARLY%20%E2%80%A2%20BUILD%20THOUGHTFULLY&fontSize=24&fontColor=FFFFFF&animation=twinkling"/>
 
 </div>
