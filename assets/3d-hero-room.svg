@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">Amal K Aji dark 3D hacker bunker</title>
+  <desc id="desc">An isometric underground hacker command room with three monitors, a water-cooled PC, glowing cables, server lights and matrix code.</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11141c"/><stop offset=".55" stop-color="#090b10"/><stop offset="1" stop-color="#030305"/></linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1e293b"/><stop offset=".12" stop-color="#111827"/><stop offset=".7" stop-color="#090b10"/><stop offset="1" stop-color="#030305"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00ff41" stop-opacity=".18"/><stop offset=".25" stop-color="#111827" stop-opacity=".8"/><stop offset="1" stop-color="#030305" stop-opacity=".95"/></linearGradient>
+    <linearGradient id="redtube" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fb7185"/><stop offset=".35" stop-color="#e11d48"/><stop offset=".8" stop-color="#581c87"/><stop offset="1" stop-color="#030305"/></linearGradient>
+    <radialGradient id="vignette"><stop offset=".35" stop-color="#111827" stop-opacity=".18"/><stop offset="1" stop-color="#030305" stop-opacity="1"/></radialGradient>
+    <radialGradient id="greenlight"><stop stop-color="#00ff41" stop-opacity=".35"/><stop offset=".5" stop-color="#10b981" stop-opacity=".12"/><stop offset="1" stop-color="#030305" stop-opacity="0"/></radialGradient>
+    <radialGradient id="redlight"><stop stop-color="#e11d48" stop-opacity=".28"/><stop offset="1" stop-color="#030305" stop-opacity="0"/></radialGradient>
+    <pattern id="scan" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#06110b"/><rect y="5" width="6" height="1" fill="#00ff41" opacity=".11"/></pattern>
+    <pattern id="floor" width="48" height="48" patternUnits="userSpaceOnUse" patternTransform="skewX(-36)"><path d="M48 0H0V48" fill="none" stroke="#581c87" stroke-width=".8" opacity=".24"/></pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000" flood-opacity=".9"/><feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#581c87" flood-opacity=".28"/></filter>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+
+  <rect width="1200" height="600" fill="#030305"/>
+  <path d="M0 0H1200V410L930 350H270L0 410Z" fill="url(#wall)"/>
+  <path d="M270 350L600 280L930 350V600H270Z" fill="#07090d"/>
+  <path d="M270 350L600 280L930 350L600 430Z" fill="url(#floor)" opacity=".78"/>
+  <path d="M600 430V600M270 350L600 600M930 350L600 600" stroke="#581c87" stroke-opacity=".32" stroke-width="2"/>
+  <ellipse cx="600" cy="430" rx="430" ry="190" fill="url(#vignette)" opacity=".7"/>
+
+  <!-- ceiling conduits -->
+  <g fill="none" stroke-linecap="round" filter="url(#glow)">
+    <path d="M80 80V210H190V275" stroke="#1e293b" stroke-width="18"/>
+    <path d="M80 80V210H190V275" stroke="#581c87" stroke-width="3" opacity=".7"/>
+    <path d="M1120 90V205H1030V270" stroke="#1e293b" stroke-width="14"/>
+    <path d="M1120 90V205H1030V270" stroke="#e11d48" stroke-width="2" opacity=".65"/>
+  </g>
+
+  <!-- desk -->
+  <g filter="url(#shadow)">
+    <path d="M175 355L600 300L1020 355L600 445Z" fill="url(#steel)" stroke="#1e293b" stroke-width="2"/>
+    <path d="M175 355L600 445V532L175 432Z" fill="#090b10" stroke="#1e293b"/>
+    <path d="M600 445L1020 355V442L600 532Z" fill="#06080c" stroke="#1e293b"/>
+    <path d="M600 300L1020 355L600 445Z" fill="#0a0c10" opacity=".78"/>
+  </g>
+  <ellipse cx="600" cy="420" rx="300" ry="95" fill="url(#greenlight)" opacity=".18"/>
+
+  <!-- left monitor -->
+  <g transform="translate(310 255)" filter="url(#shadow)">
+    <path d="M-90 0L70-32L170 2L10 36Z" fill="#11141c" stroke="#1e293b"/>
+    <path d="M-90 0V145L10 180V36Z" fill="#090b10" stroke="#1e293b"/>
+    <path d="M10 36L170 2V145L10 180Z" fill="#050806" stroke="#1e293b"/>
+    <path d="M-78 12L8 42V153L-78 126Z" fill="url(#scan)" stroke="#10b981" stroke-opacity=".65"/>
+    <g fill="none" stroke="#00ff41" stroke-width="1.4" opacity=".78">
+      <circle cx="-25" cy="76" r="43"/>
+      <ellipse cx="-25" cy="76" rx="43" ry="18" transform="rotate(-18 -25 76)"/>
+      <ellipse cx="-25" cy="76" rx="18" ry="43" transform="rotate(22 -25 76)"/>
+      <path d="M-68 76H18M-25 34V118M-54 48L-2 104M-53 104L3 48"/>
+      <circle cx="-2" cy="55" r="3" fill="#00ff41"/><circle cx="-52" cy="98" r="3" fill="#e11d48"/>
+    </g>
+  </g>
+
+  <!-- center monitor -->
+  <g transform="translate(530 220)" filter="url(#shadow)">
+    <path d="M-118 0L55-38L225 6L50 48Z" fill="#11141c" stroke="#1e293b"/>
+    <path d="M-118 0V176L50 218V48Z" fill="#090b10" stroke="#1e293b"/>
+    <path d="M50 48L225 6V176L50 218Z" fill="#050806" stroke="#1e293b"/>
+    <path d="M-103 15L38 52V190L-103 153Z" fill="url(#scan)" stroke="#00ff41" stroke-opacity=".8"/>
+    <path d="M38 52L210 18V158L38 190Z" fill="url(#scan)" stroke="#10b981" stroke-opacity=".6"/>
+    <g fill="#00ff41" font-family="ui-monospace,monospace" font-size="10" opacity=".9">
+      <text x="-92" y="36">ROOT@BUNKER:~$</text><text x="-92" y="55">decrypt --layer 07</text><text x="-92" y="74">0x4F 10110...</text>
+      <text x="-92" y="93">OPEN SOCKET /dev</text><text x="-92" y="112">[OK] NODE 04</text><text x="-92" y="131">TRACE: 0404</text>
+      <text x="-92" y="150">_</text>
+      <animate attributeName="opacity" values=".9;.2;.9" dur="1.1s" repeatCount="indefinite"/>
+    </g>
+    <g fill="#00ff41" opacity=".55">
+      <rect x="48" y="70" width="3" height="80"/><rect x="65" y="96" width="3" height="54"/>
+      <rect x="82" y="82" width="3" height="68"/><rect x="99" y="108" width="3" height="42"/>
+      <rect x="116" y="92" width="3" height="58"/><rect x="133" y="118" width="3" height="32"/>
+    </g>
+  </g>
+
+  <!-- right diagnostics monitor -->
+  <g transform="translate(800 255)" filter="url(#shadow)">
+    <path d="M-70 0L65-30L165 4L30 36Z" fill="#11141c" stroke="#1e293b"/>
+    <path d="M-70 0V135L30 168V36Z" fill="#090b10" stroke="#1e293b"/>
+    <path d="M30 36L165 4V130L30 168Z" fill="#050806" stroke="#1e293b"/>
+    <path d="M-58 13L20 40V143L-58 116Z" fill="url(#scan)" stroke="#10b981" stroke-opacity=".7"/>
+    <g fill="none" stroke="#00ff41" stroke-width="2">
+      <path d="M-48 92L-32 82L-18 96L-5 55L8 70" opacity=".85"/>
+      <path d="M-48 108H8" stroke="#581c87"/>
+    </g>
+    <g font-family="ui-monospace,monospace" font-size="9" fill="#00ff41">
+      <text x="-48" y="36">CPU 72%</text><text x="-48" y="51">GPU 64%</text><text x="-48" y="66">NET 24MB</text>
+    </g>
+  </g>
+
+  <!-- open-frame PC -->
+  <g transform="translate(905 360)" filter="url(#shadow)">
+    <path d="M0 0L150 24V175L0 150Z" fill="#080a0e" stroke="#1e293b" stroke-width="3"/>
+    <path d="M150 24L205-4V120L150 175Z" fill="url(#glass)" stroke="#1e293b" stroke-width="2"/>
+    <path d="M0 0L55-28L205-4L150 24Z" fill="#11141c" stroke="#1e293b"/>
+    <g fill="#030305" stroke="#581c87">
+      <circle cx="55" cy="62" r="29"/><circle cx="55" cy="62" r="18" stroke="#e11d48"/>
+      <circle cx="55" cy="118" r="29"/><circle cx="55" cy="118" r="18" stroke="#10b981"/>
+    </g>
+    <g stroke="#1e293b" stroke-width="5">
+      <path d="M55 62V33M55 62L84 62M55 62V91M55 62L26 62">
+        <animateTransform attributeName="transform" type="rotate" from="0 55 62" to="360 55 62" dur="2.4s" repeatCount="indefinite"/>
+      </path>
+      <path d="M55 118V89M55 118L84 118M55 118V147M55 118L26 118">
+        <animateTransform attributeName="transform" type="rotate" from="360 55 118" to="0 55 118" dur="1.8s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <path d="M30 8C20 58 100 56 95 112S150 145 150 145" fill="none" stroke="url(#redtube)" stroke-width="9" filter="url(#glow)">
+      <animate attributeName="opacity" values=".55;1;.55" dur="2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- under-desk server -->
+  <g transform="translate(230 465)" filter="url(#shadow)">
+    <path d="M0 0L125-24L198 5L72 34Z" fill="#11141c" stroke="#1e293b"/>
+    <path d="M0 0V90L72 122V34Z" fill="#090b10" stroke="#1e293b"/>
+    <path d="M72 34L198 5V88L72 122Z" fill="#06080c" stroke="#1e293b"/>
+    <g>
+      <circle cx="92" cy="58" r="4" fill="#00ff41"><animate attributeName="opacity" values="1;.15;1" dur="1.3s" repeatCount="indefinite"/></circle>
+      <circle cx="112" cy="53" r="4" fill="#e11d48"><animate attributeName="opacity" values=".2;1;.2" dur=".8s" repeatCount="indefinite"/></circle>
+      <circle cx="132" cy="49" r="4" fill="#00ff41"><animate attributeName="opacity" values="1;1;.1;1" dur="2.1s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+
+  <!-- keyboard and mug -->
+  <g transform="translate(485 420)">
+    <path d="M0 0L210 25L260 7L48-22Z" fill="#11141c" stroke="#1e293b"/>
+    <g fill="#030305" stroke="#581c87" stroke-width=".5">
+      <path d="M20 2L38 4V12L20 10ZM42 5L60 7V15L42 13Z"/>
+      <path d="M64 8L82 10V18L64 16ZM86 11L104 13V21L86 19Z"/>
+      <path d="M108 14L126 16V24L108 22ZM130 17L148 19V27L130 25Z"/>
+    </g>
+    <ellipse cx="133" cy="12" rx="115" ry="18" fill="#00ff41" opacity=".08" filter="url(#glow)"/>
+  </g>
+  <g transform="translate(400 403)">
+    <ellipse cx="0" cy="12" rx="24" ry="10" fill="#030305" stroke="#1e293b"/>
+    <path d="M-18 12V-20H18V12" fill="#11141c" stroke="#1e293b"/>
+    <ellipse cx="0" cy="-20" rx="18" ry="7" fill="#030305" stroke="#581c87"/>
+  </g>
+
+  <!-- braided cables -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M310 535C410 570 690 558 760 600" stroke="#11141c" stroke-width="10"/>
+    <path d="M310 535C410 570 690 558 760 600" stroke="#581c87" stroke-width="2" stroke-dasharray="8 12" opacity=".7"/>
+    <path d="M860 535C820 575 800 590 720 600" stroke="#11141c" stroke-width="8"/>
+  </g>
+
+  <!-- central holographic emblem -->
+  <g transform="translate(600 155)" filter="url(#glow)">
+    <animateTransform attributeName="transform" type="translate" values="600 155;600 145;600 155" dur="4s" repeatCount="indefinite"/>
+    <ellipse rx="88" ry="36" fill="#00ff41" opacity=".08"/>
+    <path d="M0-54L46-26V30L0 58L-46 30V-26Z" fill="#090b10" stroke="#00ff41" stroke-width="2" opacity=".92"/>
+    <path d="M0-54V58M-46-26L46 30M46-26L-46 30" stroke="#581c87" stroke-width="1"/>
+    <text x="0" y="8" text-anchor="middle" fill="#00ff41" font-family="ui-monospace,monospace" font-size="18" font-weight="700">AMAL</text>
+  </g>
+
+  <!-- title with 3D extrusion and occasional 2-frame RGB glitch -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-weight="900" text-anchor="middle">
+    <text x="602" y="578" font-size="30" fill="#581c87" opacity=".8">AMAL K AJI // HACKER DECK</text>
+    <text x="600" y="575" font-size="30" fill="#00ff41">AMAL K AJI // HACKER DECK</text>
+    <text x="600" y="575" font-size="30" fill="#e11d48" opacity=".45">
+      AMAL K AJI // HACKER DECK
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 0;3 -1;-3 1;0 0;0 0" keyTimes="0;.92;.94;.96;.98;1" dur="6s" repeatCount="indefinite"/>
+    </text>
+  </g>
+  <rect width="1200" height="600" fill="url(#vignette)" pointer-events="none"/>
+</svg>

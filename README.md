@@ -1,139 +1,225 @@
 <div align="center">
-  <img src="./profile-3d-showcase.svg" width="100%" alt="Amal K. Aji - Founder, Software Developer, AI and Cybersecurity Builder"/>
-</div>
 
-<div align="center">
+# <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=900&color=00FF41&center=true&vCenter=true&repeat=true&width=620&lines=AMAL+K+AJI+%2F%2F+SYSTEM+ONLINE;CYBERSECURITY+%2B+SOFTWARE+ENGINEERING;BUILDING+BEYOND+THE+SCREEN" alt="Animated terminal title" />
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-8B7CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://amalkaji-mca.github.io/Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amal-k-aji-nyxara-in/)
-[![Email](https://img.shields.io/badge/EMAIL-EC6CFF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amalkunnumpurth@gmail.com)
-[![Nyxara India](https://img.shields.io/badge/NYXARA_INDIA-66E3FF?style=for-the-badge&logo=github&logoColor=111827)](https://github.com/nyxaraindia)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/3d-hero-room.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/3d-hero-room.svg">
+  <img src="./assets/3d-hero-room.svg" width="100%" alt="Dark 3D hacker bunker command room">
+</picture>
 
-</div>
+<a href="https://amalkaji-mca.github.io/Portfolio/">
+  <img src="https://img.shields.io/badge/%E2%96%B6_ENTER_3D_INTERACTIVE_ROOM-030305?style=for-the-badge&labelColor=030305&color=e11d48" alt="Enter 3D Interactive Room">
+</a>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1400&color=66E3FF&center=true&vCenter=true&width=780&lines=Founder+%26+CEO+at+Nyxara+India;Building+AI-Driven+Digital+Products;Exploring+Cybersecurity+%26+Cloud;Integrated+MCA+%2B+2026-2031+Journey" alt="Animated developer roles"/>
-</div>
+<br>
 
----
-
-## Mission
-
-I’m an **Integrated MCA student** at Amal Jyothi College of Engineering (2026–2031), a software developer, and **Founder & CEO of Nyxara India**. I build across generative AI, mobile engineering, software products, and cybersecurity—turning ambitious ideas into useful, working systems.
-
-```text
-FOCUS  →  AI  +  MOBILE  +  SECURITY
-METHOD →  UNDERSTAND  →  BUILD  →  IMPROVE
-ETHOS  →  THINK CLEARLY  ·  SHIP THOUGHTFULLY
-```
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Leadership</h3>
-      <p><strong>Founder & CEO · <a href="https://github.com/nyxaraindia">Nyxara India</a></strong><br/>August 2026–Present</p>
-      <p>Hands-on product thinking, practical engineering, team momentum, and continuous learning.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Education</h3>
-      <p><strong>Integrated MCA</strong><br/>Amal Jyothi College of Engineering<br/>2026–2031</p>
-      <p>Building a strong foundation across software, data, AI, security, and engineering.</p>
-    </td>
-  </tr>
-</table>
-
----
-
-## Technology Universe
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,dart,flutter,js,html,css,firebase,sqlite,git,github,vscode&perline=6" alt="Programming and development technologies"/>
-</div>
-
-<table>
-  <tr><th>Now Building</th><th>Now Exploring</th><th>Long-Term Interests</th></tr>
-  <tr>
-    <td>Flutter · Dart · Python<br/>JavaScript · Firebase · SQLite</td>
-    <td>Machine learning · Foundation models<br/>Cloud infrastructure · Cyber defense</td>
-    <td>Responsible AI · Product engineering<br/>Mobile experiences · Security design</td>
-  </tr>
-</table>
-
----
-
-## Selected Work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://amalkaji-mca.github.io/Portfolio/">Personal Portfolio</a></h3>
-      <p>Background, skills, projects, and development journey.</p>
-      <p><strong>Stack:</strong> HTML · CSS · JavaScript</p>
-      <p><a href="https://github.com/amalkaji-mca/Portfolio">Source</a> · <a href="https://amalkaji-mca.github.io/Portfolio/">Live</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/nyxaraindia">Nyxara India</a></h3>
-      <p>Public product and AI initiatives across the Nyxara ecosystem.</p>
-      <p><a href="https://github.com/nyxaraindia/TWELVEND">TWELVEND</a> · <a href="https://github.com/nyxaraindia/Nyxara-Ai">Nyxara-Ai</a> · <a href="https://github.com/nyxaraindia/AVYRON">AVYRON</a></p>
-      <p><a href="https://github.com/nyxaraindia/ESVRO">ESVRO</a> · <a href="https://github.com/nyxaraindia/LUNA-NAV">LUNA-NAV</a> · <a href="https://github.com/nyxaraindia/VAYORA">VAYORA</a></p>
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-
-[![Nyxara](https://img.shields.io/badge/Explore_All-CurVitae_·_InstaXara_·_CELESTIFY_·_SKEIN-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/orgs/nyxaraindia/repositories)
+<a href="#-system-telemetry"><img src="https://img.shields.io/badge/%5B_SYSTEM_TELEMETRY_%5D-030305?style=flat-square&logo=github&logoColor=00ff41&labelColor=030305&color=161b22" alt="System Telemetry"></a>
+<a href="#-project-matrix"><img src="https://img.shields.io/badge/%5B_3D_PROJECTS_%5D-030305?style=flat-square&logo=three-dot-js&logoColor=00ff41&labelColor=030305&color=161b22" alt="3D Projects"></a>
+<a href="#-tech-stack-matrix"><img src="https://img.shields.io/badge/%5B_TECH_STACK_%5D-030305?style=flat-square&logo=hack-the-box&logoColor=00ff41&labelColor=030305&color=161b22" alt="Tech Stack"></a>
+<a href="#-terminal-drawers"><img src="https://img.shields.io/badge/%5B_CERTIFICATES_%5D-030305?style=flat-square&logo=googlescholar&logoColor=00ff41&labelColor=030305&color=161b22" alt="Certificates"></a>
+<a href="#-direct-comms-uplink"><img src="https://img.shields.io/badge/%5B_CONTACT_%5D-030305?style=flat-square&logo=gmail&logoColor=e11d48&labelColor=030305&color=161b22" alt="Contact"></a>
 
 </div>
 
----
-
-## GitHub Activity
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=amalkaji-mca&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=14" alt="GitHub statistics"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amalkaji-mca&layout=compact&theme=tokyonight&hide_border=true&border_radius=14" alt="Top languages"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=amalkaji-mca&theme=tokyonight&hide_border=true&border_radius=14" alt="GitHub contribution streak"/>
-</div>
+<br>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=amalkaji-mca&theme=react-dark&hide_border=true&area=true"/>
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=amalkaji-mca&theme=github-light&hide_border=true&area=true" alt="Amal's activity graph"/>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-telemetry.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-telemetry.svg">
+    <img src="./assets/header-telemetry.svg" width="70%" alt="System Telemetry">
   </picture>
 </div>
 
----
+<a id="-system-telemetry"></a>
 
-## Learning Journeys
+<table width="100%" border="0" cellspacing="0" cellpadding="8">
+  <tr>
+    <td width="50%" align="center">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=amalkaji-mca&show_icons=true&hide_border=true&bg_color=030305&title_color=e11d48&text_color=00ff41&icon_color=a855f7&ring_color=00ff41&border_radius=12" alt="GitHub statistics">
+    </td>
+    <td width="50%" align="center">
+      <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=amalkaji-mca&hide_border=true&background=030305&border=161b22&stroke=161b22&ring=00ff41&fire=e11d48&currStreakNum=00ff41&sideNums=00ff41&currStreakLabel=00ff41&sideLabels=00ff41&dates=94a3b8&border_radius=12" alt="GitHub contribution streak">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" colspan="2">
+      <img width="52%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amalkaji-mca&layout=compact&hide_border=true&bg_color=030305&title_color=e11d48&text_color=00ff41&icon_color=a855f7&border_radius=12" alt="Top languages">
+    </td>
+  </tr>
+</table>
 
-| Journey | Documented Progress | Completion |
-|---|---|---:|
-| **[English Fluency](https://github.com/amalkaji-mca/English-Fluency)** | 10 of 1,862 programme days · 60-minute daily target | 0.537% |
-| **[Tech Mastery](https://github.com/amalkaji-mca/Tech-Mastery-2026-2030)** | 12 of 1,461 daily learning logs | 0.82% |
-| **[LeetCode Mastery](https://github.com/amalkaji-mca/TechMastery-LeetCode)** | Days 1–2 completed · Day 3 work present | In progress |
-| **[Creative Mastery](https://github.com/amalkaji-mca/creative-mastery-2030)** | Roadmap and tracker established | Not yet quantified |
+<br>
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-projects.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-projects.svg">
+    <img src="./assets/header-projects.svg" width="70%" alt="Project Matrix">
+  </picture>
+</div>
 
-[![English](https://img.shields.io/badge/ENGLISH_FLUENCY-STARTED-2ea44f?style=flat-square&logo=readme&logoColor=white)](https://github.com/amalkaji-mca/English-Fluency)
-[![Tech](https://img.shields.io/badge/TECH_MASTERY-IN_PROGRESS-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/amalkaji-mca/Tech-Mastery-2026-2030)
-[![LeetCode](https://img.shields.io/badge/LEETCODE-PRACTISING-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://github.com/amalkaji-mca/TechMastery-LeetCode)
-[![Creative](https://img.shields.io/badge/CREATIVE_MASTERY-ROADMAP-EC6CFF?style=flat-square&logo=adobecreativecloud&logoColor=white)](https://github.com/amalkaji-mca/creative-mastery-2030)
+<a id="-project-matrix"></a>
+
+<table width="100%" border="0" cellspacing="0" cellpadding="10">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/project-portfolio.svg" width="220" alt="3D portfolio isometric icon"><br>
+      <img src="https://img.shields.io/badge/●_LIVE-030305?style=for-the-badge&labelColor=030305&color=00ff41" alt="Live status"><br><br>
+      <strong>CYBER PORTFOLIO</strong><br>
+      Immersive portfolio for cybersecurity, software engineering and creative work.<br><br>
+      <a href="https://amalkaji-mca.github.io/Portfolio/">Live Demo</a> · <a href="https://github.com/amalkaji-mca/Portfolio">Source</a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/project-bible.svg" width="220" alt="Bible Journey isometric icon"><br>
+      <img src="https://img.shields.io/badge/●_ACTIVE-030305?style=for-the-badge&labelColor=030305&color=e11d48" alt="Active status"><br><br>
+      <strong>BIBLE JOURNEY</strong><br>
+      A structured 73-book learning journey with daily storytelling, quizzes and verse insights.<br><br>
+      <a href="https://github.com/amalkaji-mca/Bible-Journey">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/project-leetcode.svg" width="220" alt="LeetCode mastery isometric icon"><br>
+      <img src="https://img.shields.io/badge/●_LEARNING-030305?style=for-the-badge&labelColor=030305&color=a855f7" alt="Learning status"><br><br>
+      <strong>TECH MASTERY / LEETCODE</strong><br>
+      A four-year problem-solving archive covering algorithms, data structures and languages.<br><br>
+      <a href="https://github.com/amalkaji-mca/TechMastery-LeetCode">Source</a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/project-mastery.svg" width="220" alt="Technology mastery isometric icon"><br>
+      <img src="https://img.shields.io/badge/●_IN_PROGRESS-030305?style=for-the-badge&labelColor=030305&color=10b981" alt="In progress status"><br><br>
+      <strong>TECH MASTERY 2026—2030</strong><br>
+      Long-form engineering journey across AI, web, cloud, systems and cybersecurity.<br><br>
+      <a href="https://github.com/amalkaji-mca/Tech-Mastery-2026-2030">Source</a>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-stack.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-stack.svg">
+    <img src="./assets/header-stack.svg" width="70%" alt="Tech Stack Matrix">
+  </picture>
+</div>
+
+<a id="-tech-stack-matrix"></a>
+
+<table width="100%" border="0" cellspacing="0" cellpadding="8">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>AI &amp; MACHINE LEARNING</strong><br><br>
+      <img src="https://img.shields.io/badge/Python-030305?style=for-the-badge&logo=python&logoColor=00ff41&labelColor=030305&color=161b22">
+      <img src="https://img.shields.io/badge/TensorFlow-030305?style=for-the-badge&logo=tensorflow&logoColor=e11d48&labelColor=030305&color=161b22">
+      <img src="https://img.shields.io/badge/OpenAI-030305?style=for-the-badge&logo=openai&logoColor=00ff41&labelColor=030305&color=161b22">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>3D &amp; GAME DEV</strong><br><br>
+      <img src="https://img.shields.io/badge/Three.js-030305?style=for-the-badge&logo=threedotjs&logoColor=00ff41&labelColor=030305&color=161b22">
+      <img src="https://img.shields.io/badge/Blender-030305?style=for-the-badge&logo=blender&logoColor=e11d48&labelColor=030305&color=161b22">
+      <img src="https://img.shields.io/badge/WebGL-030305?style=for-the-badge&logo=webgl&logoColor=a855f7&labelColor=030305&color=161b22">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>APP &amp; WEB</strong><br><br>
+      <img src="https://img.shields.io/badge/JavaScript-030305?style=for-the-badge&logo=javascript&logoColor=e11d48&labelColor=030305&color=161b22">
+      <img src="https://img.shields.io/badge/React-030305?style=for-the-badge&logo=react&logoColor=00ff41&labelColor=030305&color=161b22">
+      <img src="https://img.shields.io/badge/HTML5-030305?style=for-the-badge&logo=html5&logoColor=e11d48&labelColor=030305&color=161b22">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>SYSTEMS &amp; CLOUD</strong><br><br>
+      <img src="https://img.shields.io/badge/Linux-030305?style=for-the-badge&logo=linux&logoColor=00ff41&labelColor=030305&color=161b22">
+      <img src="https://img.shields.io/badge/Docker-030305?style=for-the-badge&logo=docker&logoColor=a855f7&labelColor=030305&color=161b22">
+      <img src="https://img.shields.io/badge/AWS-030305?style=for-the-badge&logo=amazonaws&logoColor=e11d48&labelColor=030305&color=161b22">
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<a id="-terminal-drawers"></a>
+<div align="center">
+
+<details>
+<summary><img src="https://img.shields.io/badge/⌄_CLICK_TO_EXPAND_//_SYSTEM_ARCHITECTURE_%26_BIO-030305?style=for-the-badge&labelColor=030305&color=161b22&logoColor=00ff41" alt="System Architecture drawer"></summary>
+
+```text
+AMAL@HACKER-DECK:~$ whoami
+> Cybersecurity specialist · Software engineer · Creative developer
+
+AMAL@HACKER-DECK:~$ cat mission.txt
+> Focus: secure systems, applied AI, immersive web experiences
+> Training: Integrated MCA (2026–2031) @ Amal Jyothi College
+> Philosophy: understand the system, secure the boundary, ship clearly
+
+AMAL@HACKER-DECK:~$ systemctl status workspace
+> OS      : Linux
+> Shell   : Bash / Zsh
+> Editor  : VS Code
+> Runtime : Python / JavaScript / Node.js
+> Current : building, learning, documenting
+```
+
+</details>
+
+<details>
+<summary><img src="https://img.shields.io/badge/⌄_CLICK_TO_EXPAND_//_ACHIEVEMENTS_%26_CERTIFICATES-030305?style=for-the-badge&labelColor=030305&color=161b22&logoColor=e11d48" alt="Achievements drawer"></summary>
+
+<table border="0" cellspacing="0" cellpadding="8">
+  <tr>
+    <td align="center" width="33%"><img src="https://img.shields.io/badge/HACKATHON-030305?style=for-the-badge&labelColor=030305&color=a855f7"><br><sub>Build challenges</sub></td>
+    <td align="center" width="33%"><img src="https://img.shields.io/badge/RESEARCH-030305?style=for-the-badge&labelColor=030305&color=00ff41"><br><sub>Technical exploration</sub></td>
+    <td align="center" width="33%"><img src="https://img.shields.io/badge/CYBER_RANGE-030305?style=for-the-badge&labelColor=030305&color=e11d48"><br><sub>Security practice</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<a id="-direct-comms-uplink"></a>
+<details>
+<summary><img src="https://img.shields.io/badge/⌄_CLICK_TO_EXPAND_//_DIRECT_COMMS_UPLINK-030305?style=for-the-badge&labelColor=030305&color=161b22&logoColor=00ff41" alt="Direct Comms drawer"></summary>
+
+<table border="0" cellspacing="0" cellpadding="8">
+  <tr>
+    <td align="center"><a href="https://amalkaji-mca.github.io/Portfolio/">PORTFOLIO</a></td>
+    <td align="center"><a href="https://github.com/amalkaji-mca">GITHUB</a></td>
+    <td align="center"><a href="https://www.linkedin.com/in/amal-k-aji-nyxara-in/">LINKEDIN</a></td>
+    <td align="center"><a href="mailto:amalkunnumpurth@gmail.com">EMAIL</a></td>
+    <td align="center"><a href="https://discord.com/">DISCORD</a></td>
+  </tr>
+</table>
+
+</details>
 
 </div>
 
-*Progress snapshot: 15 December 2026. Documented activity, not a claim of mastery.*
+<br>
 
----
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-contribution-grid.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-contribution-grid.svg">
+    <img src="./assets/github-contribution-grid.svg" width="92%" alt="Animated GitHub contribution grid">
+  </picture>
+</div>
 
 <div align="center">
 
-### Let’s build something meaningful.
+### LIVE MISSION LOG
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:66E3FF,50:8B7CF6,100:EC6CFF&section=footer&text=THINK%20CLEARLY%20%E2%80%A2%20BUILD%20THOUGHTFULLY&fontSize=24&fontColor=FFFFFF&animation=twinkling"/>
+<!-- LIVE_MISSION_LOG_START -->
+<sub>Run the 12-hour workflow to populate the latest public activity.</sub>
+<!-- LIVE_MISSION_LOG_END -->
 
 </div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/3d-footer-horizon.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/3d-footer-horizon.svg">
+  <img src="./assets/3d-footer-horizon.svg" width="100%" alt="Perspective cybernetic horizon">
+</picture>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="84" viewBox="0 0 700 84" role="img" aria-label="System telemetry section header">
+  <defs><linearGradient id="scan" x1="0" x2="1"><stop stop-color="#581c87" stop-opacity="0"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></linearGradient></defs>
+  <rect width="700" height="84" rx="10" fill="#030305" stroke="#161b22"/>
+  <g transform="translate(54 42)" fill="none" stroke="#a855f7" stroke-width="2">
+    <path d="M-28 14L-28-14H28V14H12L0 26L-12 14Z"/><circle cx="0" cy="-2" r="8"/>
+  </g>
+  <g transform="translate(646 42)" fill="none" stroke="#e11d48" stroke-width="2">
+    <ellipse rx="25" ry="10"/><ellipse rx="25" ry="10" transform="rotate(45)"/>
+  </g>
+  <text x="350" y="51" text-anchor="middle" fill="#00ff41" font-family="ui-monospace,monospace" font-size="25" font-weight="700" letter-spacing="7">SYSTEM_TELEMETRY</text>
+  <rect width="180" height="2" y="41" fill="url(#scan)">
+    <animate attributeName="x" values="-180;700;-180" dur="4.8s" repeatCount="indefinite"/>
+  </rect>
+</svg>
