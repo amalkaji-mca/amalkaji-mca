@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="520" viewBox="0 0 1500 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1500" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080b18"/>
+      <stop offset=".48" stop-color="#11172e"/>
+      <stop offset="1" stop-color="#17152f"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#66e3ff"/>
+      <stop offset=".5" stop-color="#8b7cf6"/>
+      <stop offset="1" stop-color="#ec6cff"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#20294a" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#11152b" stop-opacity=".96"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#050713" flood-opacity=".75"/>
+    </filter>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse" patternTransform="skewX(-25)">
+      <path d="M44 0H0V44" fill="none" stroke="#7f86a8" stroke-opacity=".10" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1500" height="520" rx="28" fill="url(#bg)"/>
+  <rect width="1500" height="520" rx="28" fill="url(#grid)"/>
+  <ellipse cx="1120" cy="485" rx="330" ry="45" fill="#050713" opacity=".72"/>
+
+  <g opacity=".28">
+    <circle cx="130" cy="90" r="3" fill="#66e3ff">
+      <animate attributeName="r" values="2;5;2" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="390" cy="58" r="2" fill="#ec6cff">
+      <animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="760" cy="90" r="3" fill="#8b7cf6">
+      <animate attributeName="cy" values="90;74;90" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1370" cy="120" r="2" fill="#66e3ff"/>
+  </g>
+
+  <g transform="translate(70 82)">
+    <text x="0" y="75" fill="#f7f8ff" font-family="Segoe UI,Arial,sans-serif" font-size="74" font-weight="800" letter-spacing="-3">AMAL K. AJI</text>
+    <text x="5" y="128" fill="url(#beam)" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="750" letter-spacing="5">FOUNDER · SOFTWARE · AI · SECURITY</text>
+    <rect x="5" y="154" width="610" height="3" rx="2" fill="#66e3ff" opacity=".8"/>
+    <text x="5" y="208" fill="#c8cce0" font-family="Segoe UI,Arial,sans-serif" font-size="22">Building useful digital products</text>
+    <text x="5" y="240" fill="#c8cce0" font-family="Segoe UI,Arial,sans-serif" font-size="22">through thoughtful engineering.</text>
+  </g>
+
+  <g transform="translate(930 70)" filter="url(#shadow)">
+    <animateTransform attributeName="transform" type="translate" values="930 70;930 58;930 70" dur="5s" repeatCount="indefinite"/>
+    <ellipse cx="250" cy="345" rx="245" ry="52" fill="#66e3ff" opacity=".10" filter="url(#glow)">
+      <animate attributeName="rx" values="220;250;220" dur="4s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="250" cy="215" rx="210" ry="210" fill="none" stroke="#66e3ff" stroke-opacity=".16" stroke-width="2"/>
+    <ellipse cx="250" cy="215" rx="155" ry="155" fill="none" stroke="#ec6cff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="8 14">
+      <animateTransform attributeName="transform" type="rotate" from="0 250 215" to="360 250 215" dur="18s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <g transform="translate(250 215)">
+      <animateTransform attributeName="transform" type="translate" values="250 215;250 205;250 215" dur="4s" repeatCount="indefinite"/>
+      <path d="M0-125L108-63V70L0 132L-108 70V-63Z" fill="url(#card)" stroke="#66e3ff" stroke-opacity=".75" stroke-width="2"/>
+      <path d="M0-125L108-63L0 2L-108-63Z" fill="#303a66" stroke="#b9a7ff" stroke-opacity=".55" stroke-width="2"/>
+      <path d="M-108-63L0 2V132L-108 70Z" fill="#171c36" stroke="#66e3ff" stroke-opacity=".42" stroke-width="2"/>
+      <path d="M108-63L0 2V132L108 70Z" fill="#24284a" stroke="#ec6cff" stroke-opacity=".42" stroke-width="2"/>
+
+      <g fill="none" stroke="#66e3ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+        <path d="M-55 25L-10-10L25 18L58-18"/>
+        <circle cx="-55" cy="25" r="7"/>
+        <circle cx="-10" cy="-10" r="7"/>
+        <circle cx="25" cy="18" r="7"/>
+        <circle cx="58" cy="-18" r="7"/>
+      </g>
+      <text x="0" y="82" text-anchor="middle" fill="#f7f8ff" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="800">NYXARA</text>
+      <text x="0" y="108" text-anchor="middle" fill="#9feaff" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="4">INDIA</text>
+    </g>
+
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 250 215" to="360 250 215" dur="12s" repeatCount="indefinite"/>
+      <g transform="translate(250 5)">
+        <circle r="28" fill="#20294a" stroke="#66e3ff" stroke-width="3"/>
+        <text x="0" y="7" text-anchor="middle" fill="#66e3ff" font-family="Arial" font-size="17" font-weight="800">AI</text>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="360 250 215" to="0 250 215" dur="16s" repeatCount="indefinite"/>
+      <g transform="translate(250 425)">
+        <circle r="26" fill="#20294a" stroke="#ec6cff" stroke-width="3"/>
+        <text x="0" y="7" text-anchor="middle" fill="#ec6cff" font-family="Arial" font-size="15" font-weight="800">PY</text>
+      </g>
+    </g>
+  </g>
+</svg>
