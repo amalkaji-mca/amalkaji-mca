@@ -53,6 +53,23 @@
 <br>
 
 <div align="center">
+  <a href="https://github.com/amalkaji-mca/TechMastery-LeetCode/blob/main/PROGRESS.md">
+    <img src="https://img.shields.io/badge/LEETCODE_MASTERY-030305?style=for-the-badge&labelColor=030305&color=a855f7" alt="LeetCode Mastery">
+  </a>
+  <br><br>
+  <table width="92%" border="0" cellspacing="0" cellpadding="8">
+    <tr>
+      <td align="center" width="25%"><strong>15</strong><br><sub>DAYS COMPLETED</sub></td>
+      <td align="center" width="25%"><strong>45</strong><br><sub>QUESTIONS SOLVED</sub></td>
+      <td align="center" width="25%"><strong>449/450</strong><br><sub>MARKS OBTAINED</sub></td>
+      <td align="center" width="25%"><strong>99.78%</strong><br><sub>OVERALL SCORE</sub></td>
+    </tr>
+  </table>
+</div>
+
+<br>
+
+<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header-projects.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/header-projects.svg">
@@ -85,7 +102,8 @@
       <img src="https://img.shields.io/badge/●_LEARNING-030305?style=for-the-badge&labelColor=030305&color=a855f7" alt="Learning status"><br><br>
       <strong>TECH MASTERY / LEETCODE</strong><br>
       A four-year problem-solving archive covering algorithms, data structures and languages.<br><br>
-      <a href="https://github.com/amalkaji-mca/TechMastery-LeetCode">Source</a>
+      <strong>15 DAYS · 45 QUESTIONS · 449/450 · 99.78%</strong><br><br>
+      <a href="https://github.com/amalkaji-mca/TechMastery-LeetCode/blob/main/PROGRESS.md">Progress</a> · <a href="https://github.com/amalkaji-mca/TechMastery-LeetCode">Source</a>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="./assets/project-mastery.svg" width="220" alt="Technology mastery isometric icon"><br>
