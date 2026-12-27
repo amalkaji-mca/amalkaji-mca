@@ -59,7 +59,7 @@
   <br><br>
   <table width="92%" border="0" cellspacing="0" cellpadding="8">
     <tr>
-      <td align="center" width="25%"><strong>15</strong><br><sub>DAYS COMPLETED</sub></td>
+      <td align="center" width="25%"><strong>17+</strong><br><sub>ACTIVE LEARNING DAYS</sub></td>
       <td align="center" width="25%"><strong>45</strong><br><sub>QUESTIONS SOLVED</sub></td>
       <td align="center" width="25%"><strong>449/450</strong><br><sub>MARKS OBTAINED</sub></td>
       <td align="center" width="25%"><strong>99.78%</strong><br><sub>OVERALL SCORE</sub></td>
@@ -102,7 +102,7 @@
       <img src="https://img.shields.io/badge/●_LEARNING-030305?style=for-the-badge&labelColor=030305&color=a855f7" alt="Learning status"><br><br>
       <strong>TECH MASTERY / LEETCODE</strong><br>
       A four-year problem-solving archive covering algorithms, data structures and languages.<br><br>
-      <strong>15 DAYS · 45 QUESTIONS · 449/450 · 99.78%</strong><br><br>
+      <strong>DAY 17 ACTIVE · LAST TRACKER: 15 DAYS · 449/450 · 99.78%</strong><br><br>
       <a href="https://github.com/amalkaji-mca/TechMastery-LeetCode/blob/main/PROGRESS.md">Progress</a> · <a href="https://github.com/amalkaji-mca/TechMastery-LeetCode">Source</a>
     </td>
     <td width="50%" align="center" valign="top">
@@ -111,6 +111,20 @@
       <strong>TECH MASTERY 2026—2030</strong><br>
       Long-form engineering journey across AI, web, cloud, systems and cybersecurity.<br><br>
       <a href="https://github.com/amalkaji-mca/Tech-Mastery-2026-2030">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://img.shields.io/badge/●_DAY_16-030305?style=for-the-badge&labelColor=030305&color=00ff41" alt="English learning progress"><br><br>
+      <strong>ENGLISH FLUENCY</strong><br>
+      A 1,862-day communication and speaking journey from foundations to professional fluency.<br><br>
+      <a href="https://github.com/amalkaji-mca/English-Fluency">Progress</a> · <a href="https://github.com/amalkaji-mca/English-Fluency">Source</a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://img.shields.io/badge/●_FOUNDATIONS-030305?style=for-the-badge&labelColor=030305&color=a855f7" alt="Creative mastery progress"><br><br>
+      <strong>CREATIVE MASTERY 2026—2030</strong><br>
+      A four-year path through graphic design, Photoshop, branding, UI/UX, video and 3D creativity.<br><br>
+      <a href="https://github.com/amalkaji-mca/creative-mastery-2030">Source</a>
     </td>
   </tr>
 </table>
@@ -231,14 +245,13 @@ AMAL@HACKER-DECK:~$ systemctl status workspace
 ### LIVE MISSION LOG
 
 <!-- LIVE_MISSION_LOG_START -->
-<code>f87189e</code> <a href="https://github.com/amalkaji-mca/amalkaji-mca/commit/f87189e8ea76e322751319c2f93bd321996e5f8c">chore(profile): refresh 3D dashboard</a> <sub>— amalkaji-mca</sub><br>
-<code>0c5a7ce</code> <a href="https://github.com/amalkaji-mca/TechMastery-LeetCode/commit/0c5a7ce8920a471af5bf7b76f38d75c98510ab27">Day 17</a> <sub>— TechMastery-LeetCode</sub><br>
-<code>56d8058</code> <a href="https://github.com/amalkaji-mca/Portfolio/commit/56d80583a32501b58ba9a8b6e45a6f19961f50f1">Portfolio Updation</a> <sub>— Portfolio</sub><br>
-<code>e21e4b5</code> <a href="https://github.com/amalkaji-mca/Bible-Journey/commit/e21e4b547a3de063f22afa5adf6d5e0c03ec76a2">Create 2026-12-15.md</a> <sub>— Bible-Journey</sub><br>
-<code>b35af3e</code> <a href="https://github.com/amalkaji-mca/Tech-Mastery-2026-2030/commit/b35af3e0fed11aaef735126a5b6b0a513ad6fd52">Update DAY-015-MODULES-AND-IMPORTS-IN-PYTHON.md</a> <sub>— Tech-Mastery-2026-2030</sub><br>
-<code>STAR</code> <a href="https://github.com/nyxaraindia/ns-code-releases">nyxaraindia/ns-code-releases</a> <sub>— starred repository</sub><br>
-<code>STAR</code> <a href="https://github.com/amalkaji-mca/Bible-Journey">amalkaji-mca/Bible-Journey</a> <sub>— starred repository</sub><br>
-<code>STAR</code> <a href="https://github.com/nyxaraindia/stikora-ai">nyxaraindia/stikora-ai</a> <sub>— starred repository</sub>
+<code>46b512a</code> <a href="https://github.com/amalkaji-mca/Tech-Mastery-2026-2030/commit/46b512a">Day 16 and re-planing</a> <sub>— Tech-Mastery-2026-2030</sub><br>
+<code>9958057</code> <a href="https://github.com/amalkaji-mca/English-Fluency/commit/9958057">Day 16</a> <sub>— English-Fluency</sub><br>
+<code>0c5a7ce</code> <a href="https://github.com/amalkaji-mca/TechMastery-LeetCode/commit/0c5a7ce">Day 17</a> <sub>— TechMastery-LeetCode</sub><br>
+<code>56d8058</code> <a href="https://github.com/amalkaji-mca/Portfolio/commit/56d8058">Portfolio Updation</a> <sub>— Portfolio</sub><br>
+<code>e21e4b5</code> <a href="https://github.com/amalkaji-mca/Bible-Journey/commit/e21e4b5">Create 2026-12-15.md</a> <sub>— Bible-Journey</sub><br>
+<code>ccd199b</code> <a href="https://github.com/amalkaji-mca/creative-mastery-2030/commit/ccd199b">Create day-01-what-is-design.md</a> <sub>— creative-mastery-2030</sub><br>
+<code>f87189e</code> <a href="https://github.com/amalkaji-mca/amalkaji-mca/commit/f87189e">chore(profile): refresh 3D dashboard</a> <sub>— amalkaji-mca</sub>
 <!-- LIVE_MISSION_LOG_END -->
 
 </div>
